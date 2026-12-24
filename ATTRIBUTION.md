@@ -1,17 +1,22 @@
 # Qaida Noorania Audio
 
 Lesson audio for the «مصحف ومواقيت» app, organised for tap-to-read:
-each `lessons/lesson-XX.zip` contains the individual MP3 clip for every
-letter / word / sentence in that lesson, in reading order
+each `lessons/lesson-XX.zip` (17 lessons) contains the individual MP3 clip
+for every letter / word / sentence in that lesson, in reading order
 (e.g. `01001.mp3`, `01002.mp3`, ...). `index.json` lists every clip with
-its lesson, order, book page and tap coordinates on the original page image,
-so the app can play, repeat and highlight the exact item the user taps.
+its lesson, order and text, so the app can play, repeat and highlight the
+exact item the user taps.
 
-## Source and licence
+## Source and permission
 
-- Source: "Al Qaida Al Nooraniya" by Qamar Apps
-- Reciter: Mufti Mohammed Ghiyas Mohiuddin (Madrasa Arabia Hifzul Quraan, India)
-- Licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
-  https://creativecommons.org/licenses/by-sa/4.0/
+- Source: Qaida Noorania lessons by Sheikh Alaa Masri on his YouTube
+  channel (@alaamasri_84):
+  https://youtube.com/playlist?list=PLG382nHLz8XECod_qEZ37NTlZQg4jNTkC
+- Reciter: Sheikh Alaa Masri (الشيخ علاء مصري)
+- The lesson recordings were segmented per letter/word, trimmed and
+  loudness-normalised for in-app tap-to-read, streaming and offline
+  download, with the reciter's explicit permission (2026-12-24:
+  «واذا صوت القناة مناسب تفضل استخدمه»).
 
-The audio in this repository remains under the same CC BY-SA 4.0 licence.
+The audio remains the reciter's; it is not offered under a Creative
+Commons licence. Please ask Sheikh Alaa Masri before reusing it elsewhere.
